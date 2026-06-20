@@ -1,0 +1,19 @@
+Test Case 1
+Input: Deepika, 95
+Output: Grade A
+
+Test Case 2
+Input: Deepika, 85
+Output: Grade B
+
+Test Case 3
+Input: Deepika, 75
+Output: Grade C
+
+Test Case 4
+Input: Deepika, 65
+Output: Grade D
+
+Test Case 5
+Input: Deepika, 50
+Output: Grade F
